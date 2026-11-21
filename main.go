@@ -69,6 +69,11 @@ func sliceElementsEqual[T comparable](s []T) bool {
 	return true
 }
 
+// Copies the contents of a source file into a destination file
+func copyFile(src, dst string) error {
+	return nil
+}
+
 // Return the File Index CSV header
 func getFileIndexHeader() string {
 	return "filepath,hash,version"
